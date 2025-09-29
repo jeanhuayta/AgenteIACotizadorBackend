@@ -1,0 +1,13 @@
+Flask==2.0.1
+gunicorn==20.1.0
+psycopg[binary,pool]==3.2.6
+werkzeug==2.0.3
+lark
+langchain
+langgraph
+langgraph-checkpoint-postgres
+langchain-openai
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-elasticsearch
