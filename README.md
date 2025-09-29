@@ -61,6 +61,9 @@ Frontend: desplegar la UI en Vercel.
   └ Dockerfile	Imagen multistage ligera.
   └ requirements.txt	Dependencias congeladas.
 
+Plantillas FrontEnd (repos externos):
+
+Login con Google → https://github.com/jeanhuayta/AgenteIACotizadorFrontEndVercel
 
 **🗺️ Arquitectura**
 <img width="1291" height="420" alt="image" src="https://github.com/user-attachments/assets/f4785891-a57c-4b85-9990-26fb603bdfda" />
